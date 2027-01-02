@@ -1,0 +1,3 @@
+# Cloudflare Pages natively resolves directory index.html routes and redirects
+# /directory/index.html to /directory/. No custom URL redirects are needed.
+# Leave the existing indexed routes and canonical URLs intact.
